@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 195" width="560" height="195">
+  <!-- CROCS REFORM wordmark -->
+  <g fill="#f4f4f0">
+    <!-- C -->
+    <path transform="translate(24,8)" fill-rule="evenodd" d="M24 0 L71 0 L95 24 L95 76 L71 100 L24 100 L0 76 L0 24 Z M44 28 L105 28 L105 72 L44 72 L28 56 L28 44 Z"/>
+    <!-- R -->
+    <path transform="translate(127,8)" fill-rule="evenodd" d="M0 0 L71 0 L95 24 L95 46 L74 66 L95 100 L64 100 L30 64 L30 100 L0 100 Z M30 26 L74 26 L74 54 L30 54 Z"/>
+    <!-- O with 4 Crocs holes -->
+    <path transform="translate(230,8)" fill-rule="evenodd" d="M24 0 L71 0 L95 24 L95 76 L71 100 L24 100 L0 76 L0 24 Z M40 26 L55 26 L69 40 L69 60 L55 74 L40 74 L26 60 L26 40 Z"/>
+    <g transform="translate(230,8)">
+      <circle cx="40" cy="42" r="6.5"/><circle cx="55" cy="42" r="6.5"/>
+      <circle cx="40" cy="58" r="6.5"/><circle cx="55" cy="58" r="6.5"/>
+    </g>
+    <!-- C -->
+    <path transform="translate(333,8)" fill-rule="evenodd" d="M24 0 L71 0 L95 24 L95 76 L71 100 L24 100 L0 76 L0 24 Z M44 28 L105 28 L105 72 L44 72 L28 56 L28 44 Z"/>
+    <!-- S -->
+    <path transform="translate(436,8)" d="M10 0 L85 0 L95 10 L95 26 L26 26 L26 37 L95 37 L95 90 L85 100 L10 100 L0 90 L0 74 L69 74 L69 63 L0 63 L0 10 Z"/>
+    <!-- REFORM -->
+    <path transform="translate(80,140) scale(0.42)" fill-rule="evenodd" d="M0 0 L71 0 L95 24 L95 46 L74 66 L95 100 L64 100 L30 64 L30 100 L0 100 Z M30 26 L74 26 L74 54 L30 54 Z"/>
+    <path transform="translate(154,140) scale(0.42)" d="M0 0 L70 0 L70 24 L26 24 L26 38 L62 38 L62 62 L26 62 L26 76 L70 76 L70 100 L0 100 Z"/>
+    <path transform="translate(217,140) scale(0.42)" d="M0 0 L70 0 L70 24 L26 24 L26 38 L62 38 L62 62 L26 62 L26 100 L0 100 Z"/>
+    <path transform="translate(281,140) scale(0.42)" fill-rule="evenodd" d="M24 0 L71 0 L95 24 L95 76 L71 100 L24 100 L0 76 L0 24 Z M40 26 L55 26 L69 40 L69 60 L55 74 L40 74 L26 60 L26 40 Z"/>
+    <path transform="translate(355,140) scale(0.42)" fill-rule="evenodd" d="M0 0 L71 0 L95 24 L95 46 L74 66 L95 100 L64 100 L30 64 L30 100 L0 100 Z M30 26 L74 26 L74 54 L30 54 Z"/>
+    <path transform="translate(429,140) scale(0.42)" d="M0 0 L26 0 L45 44 L64 0 L90 0 L90 100 L64 100 L64 44 L45 44 L26 44 L26 100 L0 100 Z"/>
+  </g>
+  <!-- lime slashes flanking REFORM -->
+  <g fill="#c8ff00">
+    <path d="M44 140 L80 140 L68 182 L32 182 Z"/>
+    <path d="M486 140 L522 140 L510 182 L474 182 Z"/>
+  </g>
+  <!-- trademark -->
+  <text x="540" y="30" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f4f4f0">&#8482;</text>
+</svg>
